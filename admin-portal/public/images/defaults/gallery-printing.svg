@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" rx="20" fill="#111827"/>
+  <rect x="150" y="92" width="340" height="190" rx="18" fill="#1F2937" stroke="#10B981" stroke-width="2"/>
+  <rect x="210" y="52" width="220" height="60" rx="8" fill="#E2E8F0"/>
+  <rect x="210" y="242" width="220" height="82" rx="8" fill="#F8FAFC"/>
+  <circle cx="440" cy="142" r="10" fill="#22C55E"/>
+  <text x="320" y="366" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-size="20" font-weight="600">Color Laser Print &amp; HD Scanning</text>
+</svg>
